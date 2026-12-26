@@ -108,9 +108,8 @@ document.getElementById("cari").addEventListener("input", function () {
 
 document.getElementById("form-pesan").addEventListener("submit", function (e) {
   e.preventDefault();
-  const f = new FormData(e.target);
-  const teks = "Hi, I am " + f.get("nama") + "\nEmail: " + f.get("email") + "\nPhone: " + f.get("hp");
-  window.open("https://wa.me/" + NOMOR_WA + "?text=" + encodeURIComponent(teks), "_blank", "noopener");
+  e.target.reset();
+  document.getElementById("terkirim").hidden = false;
 });
 
 const tombolMusik = document.getElementById("musik");
