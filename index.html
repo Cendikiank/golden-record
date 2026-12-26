@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Golden Record</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home">The Golden Record</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#tentang">About Us</a>
+      <div class="menu">
+        <button id="buka-menu" type="button" aria-expanded="false">Menu <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-down"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+        <div class="daftar"><a href="#koleksi">Collection</a><a href="#galeri">Gallery</a><a href="#kontak">Contact</a></div>
+      </div>
+    </nav>
+    <div class="aksi">
+      <button id="buka-cari" type="button" aria-label="Search"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></button>
+      <button id="buka-keranjang" type="button" aria-label="Cart"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-shopping-cart"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg><span id="jumlah">0</span></button>
+    </div>
+    <div id="kotak-cari" hidden><input id="cari" type="search" placeholder="Search album or artist..." aria-label="Search album or artist"></div>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Find Music in Every Spin</h1>
+    <p>Handpicked records to keep you company.</p>
+    <a class="tombol" href="#koleksi">Browse Collection</a>
+  </section>
+
+  <main>
+    <section id="tentang">
+      <h2>About Us</h2>
+      <p>The Golden Record is a small vinyl shop for people who love to enjoy an album from the first track to the last. We carry a selection ranging from rock, indie and shoegaze to hip-hop.</p>
+    </section>
+
+    <section id="koleksi">
+      <h2>Vinyl Collection</h2>
+      <p id="kosong" hidden>No albums found.</p>
+      <div class="grid koleksi">
+      <article class="kartu">
+        <div class="putar" data-lagu="lagu/lagu1.mp3">
+          <img src="images/vinyl1.png" alt="Vinyl Blue Bell Knoll - Cocteau Twins">
+          <span class="info">&#9835; Hover to play</span>
+        </div>
+        <h3>Blue Bell Knoll</h3>
+        <p>Cocteau Twins</p>
+        <a class="spotify" href="https://open.spotify.com/search/Blue%20Bell%20Knoll%20Cocteau%20Twins" target="_blank" rel="noopener">Listen on Spotify</a>
+        <p class="harga">Rp650.000</p>
+        <button class="tombol tambah" type="button">+ Add to Cart</button>
+      </article>
+      <article class="kartu">
+        <div class="putar" data-lagu="lagu/lagu2.mp3">
+          <img src="images/vinyl2.png" alt="Vinyl OK Computer - Radiohead">
+          <span class="info">&#9835; Hover to play</span>
+        </div>
+        <h3>OK Computer</h3>
+        <p>Radiohead</p>
+        <a class="spotify" href="https://open.spotify.com/search/OK%20Computer%20Radiohead" target="_blank" rel="noopener">Listen on Spotify</a>
+        <p class="harga">Rp600.000</p>
+        <button class="tombol tambah" type="button">+ Add to Cart</button>
+      </article>
+      <article class="kartu">
+        <div class="putar" data-lagu="lagu/lagu3.mp3">
+          <img src="images/vinyl3.png" alt="Vinyl Demon Days (2005) - Gorillaz">
+          <span class="info">&#9835; Hover to play</span>
+        </div>
+        <h3>Demon Days (2005)</h3>
+        <p>Gorillaz</p>
+        <a class="spotify" href="https://open.spotify.com/search/Demon%20Days%20Gorillaz" target="_blank" rel="noopener">Listen on Spotify</a>
+        <p class="harga">Rp750.000</p>
+        <button class="tombol tambah" type="button">+ Add to Cart</button>
+      </article>
+      <article class="kartu">
+        <div class="putar" data-lagu="lagu/lagu4.mp3">
+          <img src="images/vinyl4.png" alt="Vinyl OCTANE - Don Toliver">
+          <span class="info">&#9835; Hover to play</span>
+        </div>
+        <h3>OCTANE</h3>
+        <p>Don Toliver</p>
+        <a class="spotify" href="https://open.spotify.com/search/OCTANE%20Don%20Toliver" target="_blank" rel="noopener">Listen on Spotify</a>
+        <p class="harga">Rp700.000</p>
+        <button class="tombol tambah" type="button">+ Add to Cart</button>
+      </article>
+      <article class="kartu">
+        <div class="putar" data-lagu="lagu/lagu5.mp3">
+          <img src="images/vinyl5.png" alt="Vinyl Hatful of Hollow (1984) - The Smiths">
+          <span class="info">&#9835; Hover to play</span>
+        </div>
+        <h3>Hatful of Hollow (1984)</h3>
+        <p>The Smiths</p>
+        <a class="spotify" href="https://open.spotify.com/search/Hatful%20of%20Hollow%20The%20Smiths" target="_blank" rel="noopener">Listen on Spotify</a>
+        <p class="harga">Rp600.000</p>
+        <button class="tombol tambah" type="button">+ Add to Cart</button>
+      </article>
+      <article class="kartu">
+        <div class="putar" data-lagu="lagu/lagu6.mp3">
+          <img src="images/vinyl7.png" alt="Vinyl Souvlaki - Slowdive">
+          <span class="info">&#9835; Hover to play</span>
+        </div>
+        <h3>Souvlaki (1993)</h3>
+        <p>Slowdive</p>
+        <a class="spotify" href="https://open.spotify.com/search/Souvlaki%20Slowdive" target="_blank" rel="noopener">Listen on Spotify</a>
+        <p class="harga">Rp700.000</p>
+        <button class="tombol tambah" type="button">+ Add to Cart</button>
+      </article>
+      </div>
+    </section>
+
+    <section id="galeri">
+      <h2>Gallery</h2>
+      <div class="rol">
+        <div class="jalur">
+          <img src="images/ruang.jpg" alt="A music listening corner">
+          <img src="images/rak.jpg" alt="Vinyl shelves in the shop">
+          <img class="polos" src="images/pemutar.png" alt="A classic turntable">
+          <img src="images/ruang.jpg" alt="">
+          <img src="images/rak.jpg" alt="">
+          <img class="polos" src="images/pemutar.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2>Contact Us</h2>
+      <p>Drop by or send us a message, we would love to hear from you.<br>Jalan Braga, Sumur Bandung, Bandung, West Java. Open Tuesday to Sunday, 11 AM to 8 PM.</p>
+      <div class="kontak-isi">
+        <iframe title="Location map" src="https://maps.google.com/maps?q=-6.9192652,107.608215&z=16&output=embed" loading="lazy"></iframe>
+        <form id="form-pesan">
+          <label><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-user"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg><input name="nama" placeholder="Name" aria-label="Name" required></label>
+          <label><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-mail"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg><input name="email" type="email" placeholder="Email" aria-label="Email" required></label>
+          <label><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg><input name="hp" type="tel" placeholder="Phone Number" aria-label="Phone Number" required></label>
+          <button class="tombol" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="sosmed"><a href="#" aria-label="Instagram"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-instagram"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a><a href="#" aria-label="Twitter"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-twitter"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a><a href="#" aria-label="Facebook"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a></div>
+    <div class="tautan"><a href="#home">Home</a><a href="#tentang">About Us</a><a href="#koleksi">Menu</a><a href="#kontak">Contact</a></div>
+    <p>Made by <b>Cendikia Nurul K</b> | &copy; 2026</p>
+    <small>College project, not a real store.</small>
+  </footer>
+  <button id="musik" type="button" aria-label="Play or stop music"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-music"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></button>
+  <script src="lagu.js"></script>
+  <aside id="keranjang" hidden>
+    <h2>Your Cart</h2>
+    <ul id="isi"></ul>
+    <p class="total">Total: <span id="total">Rp0</span></p>
+    <button id="pesan" class="tombol" type="button">Place Order</button>
+    <p id="sukses" hidden>Order placed! Thank you.</p>
+    <button id="tutup" type="button">Close</button>
+  </aside>
+  <script src="toko.js"></script>
+</body>
+</html>

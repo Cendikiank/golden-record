@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lora&display=swap");
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Georgia, serif; background: #17121a; color: #f5ede0; line-height: 1.6; }
+header { position: sticky; top: 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 14px 24px; background: #0d0a10; }
+header a { color: #f5ede0; text-decoration: none; }
+.logo { font-size: 1.3rem; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a:hover { color: #f4a259; }
+.hero { text-align: center; padding: 100px 16px; background: radial-gradient(circle, #5b2a4e, #17121a 75%); }
+.hero h1 { font-size: 2.4rem; line-height: 1.2; margin-bottom: 12px; }
+main { max-width: 960px; margin: auto; padding: 0 16px; }
+section[id] { scroll-margin-top: 70px; }
+main section { padding: 48px 0; text-align: center; }
+h2 { color: #f4a259; margin-bottom: 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.grid img { width: 100%; border-radius: 8px; }
+.kartu { background: #241c29; border-radius: 12px; padding: 14px; }
+.harga { color: #f4a259; font-weight: bold; }
+.tombol { display: inline-block; margin-top: 18px; padding: 10px 24px; background: #f4a259; color: #17121a; border-radius: 30px; text-decoration: none; }
+iframe { width: 100%; height: 300px; border: 0; border-radius: 12px; margin-top: 16px; }
+footer { text-align: center; padding: 20px; background: #0d0a10; }
+@media (max-width: 600px) {
+  header { position: static; justify-content: center; }
+  nav { justify-content: center; }
+  .hero { padding: 60px 12px; }
+  .hero h1 { font-size: 1.7rem; }
+}
+
+/* Foto */
+.hero { background: linear-gradient(rgba(23,18,26,.6), rgba(23,18,26,.85)), url("images/utama.jpg") center / cover; }
+.kartu img { aspect-ratio: 1; object-fit: contain; }
+.galeri img { height: 240px; object-fit: cover; }
+
+/* Vinyl tanpa latar */
+.kartu img { border-radius: 0; filter: drop-shadow(0 10px 16px rgba(0,0,0,.6)); transition: transform .3s; }
+.kartu:hover img { transform: scale(1.06) rotate(-2deg); }
+
+/* Ukuran foto vinyl disamakan */
+.kartu img { aspect-ratio: 812 / 500; margin: 12px 0; }
+
+/* Lagu saat kursor di atas vinyl */
+.putar { position: relative; cursor: pointer; }
+.info { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); white-space: nowrap; font-size: .8rem; background: #f4a259; color: #17121a; padding: 3px 12px; border-radius: 20px; opacity: 0; transition: opacity .3s; pointer-events: none; }
+.putar:hover .info { opacity: 1; }
+.spotify { display: inline-block; margin-top: 6px; font-size: .85rem; color: #f5ede0; }
+
+/* ===== Tema vintage cokelat krem ===== */
+body { font-family: Lora, Georgia, serif; background: #f3e9d8; color: #4a3224; }
+h1, h2, h3, .logo { font-family: "Playfair Display", Georgia, serif; }
+header, footer { background: #4a3224; color: #f3e9d8; }
+header a { color: #f3e9d8; }
+nav a:hover { color: #d9ae73; }
+.hero { color: #fbf4e6; background: linear-gradient(rgba(74,50,36,.55), rgba(74,50,36,.8)), url("images/utama.jpg") center / cover; }
+h2 { color: #7a4a2b; }
+h2::after { content: ""; display: block; width: 60px; height: 3px; margin: 8px auto 0; background: #b98552; }
+.kartu { background: #fbf4e6; border: 1px solid #d8c3a0; border-radius: 6px; box-shadow: 4px 4px 0 #d8c3a0; }
+.kartu img { filter: drop-shadow(0 8px 10px rgba(74,50,36,.35)); }
+.harga { color: #9a5b2e; }
+.tombol { background: #9a5b2e; color: #fbf4e6; border-radius: 4px; }
+.info { background: #4a3224; color: #fbf4e6; }
+.spotify { color: #7a4a2b; }
+.galeri img { border: 8px solid #fbf4e6; border-radius: 2px; box-shadow: 0 4px 12px rgba(74,50,36,.25); filter: sepia(.25); }
+
+/* Galeri geser otomatis */
+.rol { overflow: hidden; }
+.jalur { display: flex; width: max-content; animation: geser 25s linear infinite; }
+.jalur img { height: 260px; width: auto; margin-right: 20px; border: 8px solid #fbf4e6; box-shadow: 0 4px 12px rgba(74,50,36,.25); }
+.jalur img.polos { border: 0; box-shadow: none; filter: drop-shadow(0 6px 8px rgba(74,50,36,.35)); }
+.rol:hover .jalur { animation-play-state: paused; }
+@keyframes geser { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .rol { overflow-x: auto; } .jalur { animation: none; } }
+
+/* Baris terakhir koleksi berada di tengah */
+.koleksi { display: flex; flex-wrap: wrap; justify-content: center; }
+.koleksi .kartu { flex: 0 1 296px; }
+
+/* Layar pembuka */
+.pembuka { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; background: #f3e9d8; }
+.pembuka button { border: 0; font: inherit; cursor: pointer; }
+
+/* ===== Tema gelap elegan vintage ===== */
+body { background: #1d130d; color: #e8d9bf; }
+header, footer { background: #120b07; color: #e8d9bf; border-color: #b8935a; }
+header { border-bottom: 1px solid #5a4327; }
+footer { border-top: 1px solid #5a4327; }
+header a { color: #e8d9bf; }
+nav a:hover, .logo { color: #d2a862; }
+h2 { color: #d2a862; }
+h2::after { background: #8a6a3c; }
+.kartu { background: #281b12; border: 1px solid #5a4327; box-shadow: 0 10px 24px rgba(0,0,0,.45); }
+.kartu img { filter: drop-shadow(0 10px 14px rgba(0,0,0,.65)); }
+.harga, .spotify { color: #d2a862; }
+.tombol { background: #b8935a; color: #1d130d; }
+.info { background: #d2a862; color: #1d130d; }
+.hero { background: linear-gradient(rgba(29,19,13,.65), rgba(29,19,13,.92)), url("images/utama.jpg") center / cover; }
+.jalur img { border-color: #b8935a; box-shadow: 0 8px 18px rgba(0,0,0,.5); }
+.pembuka { background: linear-gradient(rgba(18,11,7,.7), rgba(18,11,7,.82)), url("images/pembuka.jpg") center / cover; color: #f1e3c8; }
+.pembuka h2 { color: #e6c27e; font-size: 2.2rem; }
+
+/* Menu selalu di depan isi halaman */
+header { z-index: 5; }
+
+/* Pencarian dan keranjang */
+[hidden] { display: none !important; }
+#cari { width: 100%; max-width: 420px; margin-bottom: 24px; padding: 12px 18px; font: inherit; color: #e8d9bf; background: #281b12; border: 1px solid #8a6a3c; border-radius: 30px; }
+#kosong { margin-bottom: 16px; }
+button.tombol { border: 0; font: inherit; cursor: pointer; }
+.tambah { margin-top: 10px; }
+#buka-keranjang { font: inherit; cursor: pointer; background: none; color: #d2a862; border: 1px solid #8a6a3c; border-radius: 20px; padding: 0 14px; }
+#keranjang { position: fixed; top: 0; right: 0; z-index: 8; width: min(340px, 100%); height: 100%; overflow-y: auto; padding: 24px; text-align: center; background: #120b07; border-left: 1px solid #8a6a3c; box-shadow: -10px 0 30px rgba(0,0,0,.5); }
+#isi { list-style: none; text-align: left; }
+#isi li { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #3a2a1a; }
+#isi li span { flex: 1; font-size: .9rem; }
+#isi button { width: 28px; height: 28px; cursor: pointer; background: #281b12; color: #d2a862; border: 1px solid #8a6a3c; border-radius: 6px; }
+.total { margin-top: 16px; font-weight: bold; color: #d2a862; }
+#tutup { display: block; margin: 16px auto 0; font: inherit; cursor: pointer; background: none; border: 0; color: #e8d9bf; text-decoration: underline; }
+
+/* Menu atas, ikon, kontak, dan footer */
+header { align-items: center; }
+header svg { width: 22px; height: 22px; vertical-align: middle; }
+nav { align-items: center; }
+header button { background: none; border: 0; color: #e8d9bf; font: inherit; cursor: pointer; }
+.menu { position: relative; }
+#buka-menu svg { width: 16px; height: 16px; }
+.daftar { display: none; position: absolute; top: 100%; left: 0; min-width: 150px; padding: 8px 0; background: #120b07; border: 1px solid #5a4327; border-radius: 8px; }
+.daftar a { display: block; padding: 6px 18px; }
+.menu:hover .daftar, .menu.buka .daftar { display: block; }
+.aksi { display: flex; gap: 14px; }
+#buka-keranjang { position: relative; padding: 0; border: 0; color: #e8d9bf; }
+#jumlah { position: absolute; top: -8px; right: -10px; min-width: 18px; border-radius: 9px; font-size: .7rem; line-height: 18px; background: #d2a862; color: #1d130d; }
+#kotak-cari { position: absolute; top: 100%; right: 24px; width: min(420px, calc(100% - 48px)); }
+#kotak-cari #cari { margin: 8px 0; max-width: none; box-shadow: 0 8px 20px rgba(0,0,0,.5); }
+.kontak-isi { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 24px; background: #281b12; border: 1px solid #5a4327; }
+.kontak-isi iframe, .kontak-isi > p { margin: 0; width: 100%; height: 100%; min-height: 300px; border-radius: 0; align-self: center; }
+#form-pesan { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 28px; }
+#form-pesan label { display: flex; align-items: center; gap: 12px; padding: 0 14px; border: 1px solid #5a4327; }
+#form-pesan svg { width: 20px; height: 20px; color: #d2a862; }
+#form-pesan input { flex: 1; min-width: 0; padding: 12px 0; font: inherit; color: #e8d9bf; background: none; border: 0; outline-offset: 2px; }
+#form-pesan .tombol { align-self: center; margin-top: 4px; border-radius: 30px; }
+footer { padding: 32px 16px; background: #b8935a; color: #1d130d; border: 0; }
+footer a { color: #1d130d; text-decoration: none; }
+.sosmed, .tautan { display: flex; justify-content: center; flex-wrap: wrap; gap: 28px; margin-bottom: 18px; }
+#musik { position: fixed; right: 20px; bottom: 20px; z-index: 6; width: 56px; height: 56px; border-radius: 50%; cursor: pointer; background: #281b12; color: #e8d9bf; border: 2px solid #e8d9bf; display: flex; align-items: center; justify-content: center; }
+#musik.main { background: #d2a862; color: #1d130d; }
+#musik.main svg { animation: putar 3s linear infinite; }
+@keyframes putar { to { transform: rotate(360deg); } }
+@media (max-width: 600px) { header { position: sticky; flex-direction: row; justify-content: space-between; } nav { order: 3; width: 100%; } }
+/* Agar tidak melebar di HP */
+.kontak-isi { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+.kontak-isi > * { min-width: 0; }
+@media (max-width: 600px) { header { padding: 12px 16px; } .logo { font-size: 1.1rem; } nav { justify-content: center; } }
+@media (max-width: 600px) { .daftar { left: auto; right: 0; } }
+#sukses { margin-top: 16px; color: #d2a862; font-weight: bold; } #sukses small { color: #e8d9bf; font-weight: normal; }
